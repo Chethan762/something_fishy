@@ -1,0 +1,79 @@
+body {
+    background-image: url('one.jpg');
+    background-size: cover; /* Ensures full coverage */
+    background-repeat: no-repeat;
+    background-position: center;
+}
+p {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px #2F4F4F;
+    text-indent: 40px;
+    padding: 10px 20px;
+    margin: 20px auto;
+    border: 2px solid #ADD8E6;
+    border-radius: 8px;
+    background-color: #ADD8E6;
+}
+
+.paragraph {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: rgb(0, 0, 0);
+    text-shadow: 2px 2px 4px cyan;
+    text-indent: 20px;
+}
+
+h3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    padding: 20px;
+    color: rgb(0, 0, 0);
+}
+
+h1{
+    font-size: 40px;
+    font-weight: 700;
+    font-style: oblique;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.title span:after{
+    content: ' Gaandu';
+    animation: words 6s infinite;
+}
+
+@keyframes words {
+    0%, 
+    33% {
+        content: ' Gaandu';
+        color: #00ff7f;
+    }
+
+    34%, 
+    66% {
+        content: ' Lowedakke Ball';
+        color: #ff00ff;
+    }
+
+    67%, 
+    100% {
+        content: ' Lavanga';
+        color: rgb(15, 73, 235);
+    }
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    
+}
